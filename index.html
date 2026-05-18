@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dev Kumar | Cloud Data Platform Engineering</title>
+  <meta name="description" content="Dev Kumar builds GCP data platforms, streaming and batch pipelines, Terraform automation, CI/CD, governance, and lineage systems.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="platformCanvas" aria-hidden="true"></canvas>
+
+  <header class="topbar" aria-label="Primary navigation">
+    <a class="brand" href="#home" aria-label="Dev Kumar home">
+      <span class="brand-mark">DK</span>
+      <span class="brand-copy">
+        <strong>Dev Kumar</strong>
+        <small>Cloud Data Platform Engineering</small>
+      </span>
+    </a>
+    <nav>
+      <a href="#experience">Experience</a>
+      <a href="#diagram">System</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero section-shell">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">GCP data platforms, lineage, Terraform, CI/CD, and governed analytics</p>
+        <h1>Data platforms that make pipelines reliable, observable, and easier to evolve.</h1>
+        <p class="hero-lede">
+          I build cloud-native systems across BigQuery, DataFlow, Pub/Sub, Cloud Storage,
+          Cloud Composer, DataProc, BigTable, Terraform, Tekton, Cloud Build, IAM, lineage, and governance.
+        </p>
+        <div class="dynamic-line" aria-live="polite">
+          <span class="pulse-dot"></span>
+          <span id="rotatingText">streaming and batch pipelines orchestrated with Airflow DAGs</span>
+        </div>
+        <div class="hero-actions" aria-label="Profile links">
+          <a class="button primary" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="button ghost" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+          <a class="button ghost" href="#projects">Project Links</a>
+        </div>
+      </div>
+
+      <div class="hero-media reveal">
+        <img src="assets/data-platform-hero.png" alt="Abstract cloud data platform with streaming pipelines, warehouse blocks, orchestration nodes, lineage paths, and IAM guardrails">
+        <div class="metric-strip" aria-label="Technical focus">
+          <span>BigQuery</span>
+          <span>DataFlow</span>
+          <span>Pub/Sub</span>
+          <span>Airflow</span>
+          <span>Terraform</span>
+          <span>Lineage</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell focus-grid" aria-label="Engineering strengths">
+      <article class="focus-card reveal">
+        <span class="card-index">01</span>
+        <h2>Data Platform Buildout</h2>
+        <p>BigQuery, DataFlow, Pub/Sub, Cloud Storage, Cloud SQL, Cloud Composer, DataProc, BigTable, and GKE systems.</p>
+      </article>
+      <article class="focus-card reveal">
+        <span class="card-index">02</span>
+        <h2>Infrastructure Automation</h2>
+        <p>Terraform modules, remote state, reusable submodules, YAML templates, Python provisioning, and repeatable GCP environments.</p>
+      </article>
+      <article class="focus-card reveal">
+        <span class="card-index">03</span>
+        <h2>Delivery Pipelines</h2>
+        <p>Tekton, Cloud Build, Docker image builds, GKE deployments, Git triggers, branch protection, and deployment observability.</p>
+      </article>
+      <article class="focus-card reveal">
+        <span class="card-index">04</span>
+        <h2>Governance + Lineage</h2>
+        <p>Data Catalog, Informatica EDC, metadata management, regulatory controls, data quality signals, IAM, and least-privilege access.</p>
+      </article>
+    </section>
+
+    <section class="section-shell split-section" id="experience">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Professional Experience</p>
+        <h2>Cloud data-platform work across GCP, Terraform, streaming, orchestration, and governance.</h2>
+      </div>
+
+      <div class="experience-list">
+        <article class="experience-item reveal">
+          <div class="experience-meta">
+            <span>Mar 2025 - Present</span>
+            <strong>Sprouts AI</strong>
+            <em>Software Engineer (GCP Data Platform) - Chicago, IL</em>
+          </div>
+          <ul>
+            <li>Designed GCP data pipelines (BigQuery, DataFlow, Pub/Sub, Cloud Storage) ingesting 1M+ daily events from streaming and batch sources - Apache Beam in Python with Cloud Composer (Airflow) DAGs for orchestration, cutting end-to-end pipeline runtime 40%.</li>
+            <li>Built Terraform modules (HCL, remote state, reusable submodules) and YAML configs to provision BigQuery datasets, Pub/Sub topics, Cloud Functions, and IAM service accounts across dev/staging/prod - eliminated 90% of manual provisioning.</li>
+            <li>Implemented Tekton pipelines on Cloud Build with container image builds, Docker, GKE deploys, and Git-triggered CI - reduced release-cycle time from 3 days to 4 hours at 99.9% deployment success rate.</li>
+            <li>Configured GCP IAM (custom roles, service accounts, JSON policies via Terraform) and Cloud Scheduler cron-driven Cloud Functions for cost-optimized automated resource management - cut idle-compute spend 30%.</li>
+          </ul>
+        </article>
+
+        <article class="experience-item reveal">
+          <div class="experience-meta">
+            <span>Aug 2023 - Mar 2025</span>
+            <strong>Resilience Inc</strong>
+            <em>Software Engineer (Data Engineering / GCP) - Chicago, IL</em>
+          </div>
+          <ul>
+            <li>Engineered streaming and batch pipelines on GCP using DataFlow (Apache Beam), Pub/Sub ingest, and BigQuery analytics - scaled to 500K+ monthly events with automated data lineage tracked in GCP Data Catalog and Informatica EDC.</li>
+            <li>Built Cloud Composer (Apache Airflow) DAGs in Python for ETL/ELT workflows integrating DataProc (Spark), BigQuery, and Cloud SQL; added Shell/Bash glue and cron-scheduled jobs - cut nightly batch SLA from 5 hours to 75 minutes.</li>
+            <li>Authored Python and SQL data-processing scripts on BigQuery and BigTable for analytics platform queries (partitioning, clustering, materialized views) - reduced dashboard query latency 55% and analytics infra cost 25%.</li>
+          </ul>
+        </article>
+
+        <article class="experience-item reveal">
+          <div class="experience-meta">
+            <span>Apr 2018 - Aug 2023</span>
+            <strong>Tata Steel</strong>
+            <em>Software Engineer (Data Platform / Backend)</em>
+          </div>
+          <ul>
+            <li>Built enterprise data pipelines for automotive-manufacturing telemetry - Kafka streaming and Spark/Hadoop batch ETL applying datawarehouse principles (star schema, SCD2) - supporting analytics for 40K+ users across PRE/POST IRIS and L&D platforms.</li>
+            <li>Authored Python and Shell automation for ingestion, transformation, and metadata cataloging - established data lineage and governance practices that cut data-quality incidents 50% across 30+ services.</li>
+            <li>Led a 12-person Agile team and shipped 4 GCP PoCs (BigQuery, DataFlow, Cloud Composer) that informed enterprise data-modernization roadmap and cut analytics infrastructure cost 35%.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-shell diagram-section" id="diagram">
+      <div class="section-heading reveal">
+        <p class="eyebrow">System Diagram</p>
+        <h2>A platform loop for ingestion, orchestration, warehouse performance, lineage, and delivery.</h2>
+      </div>
+
+      <div class="diagram-panel reveal">
+        <svg class="architecture-svg" viewBox="0 0 1180 590" role="img" aria-labelledby="diagramTitle diagramDesc">
+          <title id="diagramTitle">GCP data platform architecture</title>
+          <desc id="diagramDesc">Streaming and batch sources flow through Pub/Sub, DataFlow, Composer, DataProc, BigQuery, lineage, Terraform, CI/CD, and IAM guardrails.</desc>
+          <defs>
+            <linearGradient id="traceGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#4ad7ff"/>
+              <stop offset="50%" stop-color="#4cf0a5"/>
+              <stop offset="100%" stop-color="#f6b756"/>
+            </linearGradient>
+            <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+              <feGaussianBlur stdDeviation="4" result="blur"/>
+              <feMerge>
+                <feMergeNode in="blur"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+          </defs>
+
+          <path class="trace primary-trace" d="M118 292 C254 128, 374 136, 498 286 S704 456, 836 286 980 126, 1064 274"/>
+          <path class="trace secondary-trace" d="M132 392 C276 454, 392 420, 520 348 S708 174, 858 342 984 440, 1080 346"/>
+
+          <g class="node" transform="translate(44 208)">
+            <rect width="210" height="148" rx="8"/>
+            <text x="24" y="42">Sources</text>
+            <text class="node-small" x="24" y="78">Kafka + batch files</text>
+            <text class="node-small" x="24" y="106">CDC + telemetry</text>
+          </g>
+          <g class="node" transform="translate(292 82)">
+            <rect width="224" height="150" rx="8"/>
+            <text x="24" y="42">Ingestion</text>
+            <text class="node-small" x="24" y="78">Pub/Sub topics</text>
+            <text class="node-small" x="24" y="106">DataFlow Beam jobs</text>
+          </g>
+          <g class="node" transform="translate(488 330)">
+            <rect width="232" height="150" rx="8"/>
+            <text x="24" y="42">Orchestration</text>
+            <text class="node-small" x="24" y="78">Composer DAGs</text>
+            <text class="node-small" x="24" y="106">DataProc Spark</text>
+          </g>
+          <g class="node" transform="translate(734 72)">
+            <rect width="228" height="150" rx="8"/>
+            <text x="24" y="42">Analytics Store</text>
+            <text class="node-small" x="24" y="78">BigQuery models</text>
+            <text class="node-small" x="24" y="106">BigTable + Cloud SQL</text>
+          </g>
+          <g class="node" transform="translate(900 332)">
+            <rect width="224" height="150" rx="8"/>
+            <text x="24" y="42">Platform Controls</text>
+            <text class="node-small" x="24" y="78">Terraform + IAM</text>
+            <text class="node-small" x="24" y="106">lineage + CI/CD</text>
+          </g>
+
+          <g class="signal-tags">
+            <text x="252" y="304">stream</text>
+            <text x="392" y="204">schema</text>
+            <text x="594" y="286">DAG</text>
+            <text x="748" y="374">warehouse</text>
+            <text x="872" y="196">catalog</text>
+            <text x="984" y="302">policy</text>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section class="section-shell craft-section">
+      <div class="craft-copy reveal">
+        <p class="eyebrow">Engineering Temperament</p>
+        <h2>The satisfying work is turning moving data into trusted data.</h2>
+        <p>
+          I like platforms where infrastructure, lineage, cost, security, and reliability are not separate chores.
+          They are designed into the pipeline from the first topic, table, DAG, module, and deployment gate.
+        </p>
+      </div>
+      <div class="craft-timeline reveal" aria-label="Engineering workflow">
+        <div><span>01</span><strong>Shape the flow</strong><p>Model sources, SLAs, schemas, warehouse access patterns, and streaming versus batch boundaries.</p></div>
+        <div><span>02</span><strong>Automate the platform</strong><p>Use Terraform, YAML, Python, CI/CD, and IAM policies to make environments repeatable.</p></div>
+        <div><span>03</span><strong>Prove trust</strong><p>Keep lineage, metadata, cost signals, data quality checks, and deployment evidence close to the code.</p></div>
+      </div>
+    </section>
+
+    <section class="section-shell skills-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Technical Stack</p>
+        <h2>GCP services, platform automation, pipelines, warehouses, governance, and security.</h2>
+      </div>
+      <div class="skills-grid reveal" aria-label="Skill groups">
+        <div>
+          <h3>GCP Services</h3>
+          <p>BigQuery, DataFlow, Pub/Sub, Compute Engine, Cloud Storage, Cloud SQL, Cloud Functions, Cloud Scheduler, Cloud Composer, DataProc, BigTable, Cloud IAM, Data Catalog, Cloud Build, GKE</p>
+        </div>
+        <div>
+          <h3>Infrastructure</h3>
+          <p>Terraform, HCL, state management, remote backends, modules, YAML configuration, Shell, Bash, Python provisioning</p>
+        </div>
+        <div>
+          <h3>Pipelines</h3>
+          <p>Apache Beam, Airflow DAGs, Spark, Hadoop, Kafka, ETL, ELT, CDC, workflow scheduling, cron expressions</p>
+        </div>
+        <div>
+          <h3>Warehousing</h3>
+          <p>BigQuery SQL, partitioning, clustering, SCD2, star schema, snowflake schema, BigTable, DataProc, materialized views, tuning</p>
+        </div>
+        <div>
+          <h3>Governance</h3>
+          <p>GCP Data Catalog, Informatica EDC, automated lineage, metadata management, compliance frameworks, data quality monitoring</p>
+        </div>
+        <div>
+          <h3>Delivery + Security</h3>
+          <p>Tekton, Cloud Build, Docker, Kubernetes, GitHub Actions, Jenkins, branch protection, service accounts, RBAC, custom IAM roles, JSON policies</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell projects-section" id="projects">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Selected Projects</p>
+        <h2>Source and demo links across data platforms, AI, systems, trading, and product engineering.</h2>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card reveal">
+          <h3>Real-time Stock Market Analysis Pipeline</h3>
+          <p>Kafka-based streaming pipeline for real-time analytics dashboards and high-throughput event processing.</p>
+          <div class="tag-row"><span>Kafka</span><span>Streaming</span><span>Python</span></div>
+          <a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source</a>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>LangChain Chat with Search</h3>
+          <p>Agentic Python application with tool orchestration, useful for metadata enrichment and lineage-assistant patterns.</p>
+          <div class="tag-row"><span>LangChain</span><span>Agents</span><span>Python</span></div>
+          <a href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source</a>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>TradeSentinel</h3>
+          <p>Trading and monitoring product with a deployed dashboard experience.</p>
+          <div class="tag-row"><span>Markets</span><span>Product</span><span>Dashboard</span></div>
+          <div class="link-row">
+            <a href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+            <a href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>AskMyStore</h3>
+          <p>AI shopping assistant with a deployed demo and full source code.</p>
+          <div class="tag-row"><span>AI</span><span>Search</span><span>Web App</span></div>
+          <div class="link-row">
+            <a href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+            <a href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+          <p>Market data handler with multicast networking, binary protocol parsing, and order-book processing.</p>
+          <div class="tag-row"><span>C++</span><span>Networking</span><span>Low Latency</span></div>
+          <a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source</a>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>EXPOS - Experimental Operating System</h3>
+          <p>Educational OS with scheduler, memory management, system calls, and filesystem internals.</p>
+          <div class="tag-row"><span>C</span><span>OS Internals</span><span>Syscalls</span></div>
+          <a href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source</a>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>Linux Character Device Driver</h3>
+          <p>Kernel-mode character device driver with module lifecycle, proc-fs debugging, semaphore sync, and Linux API depth.</p>
+          <div class="tag-row"><span>C</span><span>Linux Kernel</span><span>ioctl</span></div>
+          <a href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source</a>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>16-Bit RISC Processor</h3>
+          <p>Verilog CPU design covering instruction set, datapath, control unit, and memory interface.</p>
+          <div class="tag-row"><span>Verilog</span><span>RTL</span><span>Hardware</span></div>
+          <a href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source</a>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>STRANGERS</h3>
+          <p>Application project showing end-to-end build, UI, and source-level ownership.</p>
+          <div class="tag-row"><span>Application</span><span>Source</span><span>Build</span></div>
+          <a href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source</a>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>Pitch Perfect</h3>
+          <p>iOS audio application project with mobile engineering source code.</p>
+          <div class="tag-row"><span>iOS</span><span>Mobile</span><span>Audio</span></div>
+          <a href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source</a>
+        </article>
+
+        <article class="project-card reveal">
+          <h3>Movie Recommendation Systems Study</h3>
+          <p>IEEE-published comparative study covering collaborative, content-based, and hybrid recommendation approaches.</p>
+          <div class="tag-row"><span>IEEE</span><span>ML</span><span>Research</span></div>
+          <div class="link-row three">
+            <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+            <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source</a>
+            <a href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-shell contact-section" id="contact">
+      <div class="contact-panel reveal">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Dev Kumar</h2>
+          <p>Cloud data platform engineer focused on GCP modernization, Terraform automation, streaming/batch pipelines, governance, and delivery systems.</p>
+        </div>
+        <div class="contact-links" aria-label="Contact links">
+          <a href="mailto:devkumar.dklv@gmail.com">devkumar.dklv@gmail.com</a>
+          <a href="tel:+13125328223">+1-312-532-8223</a>
+          <a href="https://github.com/devthedevil" target="_blank" rel="noreferrer">github.com/devthedevil</a>
+          <a href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">leetcode.com/u/dev_kumar_dklv</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
